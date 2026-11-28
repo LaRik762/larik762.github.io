@@ -1,0 +1,6 @@
+body{margin:0;font:17px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;background:#0f0f12;color:#ececf1}
+a{color:#25f4ee}main{max-width:780px;margin:0 auto;padding:40px 22px 60px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:18px}header img{width:56px;height:56px;border-radius:14px}
+h1{margin:0;font-size:30px}h2{margin-top:34px}.legal{display:flex;gap:18px;font-weight:600;margin:10px 0 26px}
+.card{background:#17171c;border:1px solid #2c2c36;border-radius:14px;padding:18px 22px;margin:14px 0}
+footer{margin-top:40px;color:#8d8d9b;font-size:14px}
